@@ -183,12 +183,11 @@ ZA prošel od roku 1996 desítkami dílčích novel, z nichž **klíčové jsou 
 
 Komentář **necituje konkrétní rozhodnutí Nejvyššího soudu ani Nejvyššího správního soudu** (uživatel požádal o výklad bez živé rešerše). Jsou však přípustné odkazy na **stěžejní nálezy Ústavního soudu**, které utvářejí ústavní rámec advokacie a které máme v repertoáru jako standardní landmark věci:
 
-- **Pl. ÚS 4/19** (= **302/2019 Sb.**) — kárná odpovědnost advokáta a ústavní limity kárného řízení.
-- **Pl. ÚS 22/19** (= **28/2020 Sb.**); **Pl. ÚS 23/19** (= **43/2020 Sb.**); **Pl. ÚS 26/19** (= **176/2020 Sb.**) — série nálezů k § 9 odst. 5 ZA a k navazujícím otázkám.
-- **Pl. ÚS 17/21** (= **443/2021 Sb.**) — § 9 odst. 7 ZA a otázka svéprávnosti / podpůrných opatření jako překážky výkonu advokacie.
+- **Pl. ÚS 4/19** (= **302/2019 Sb.**) — první z nálezů, jimiž ÚS zčásti zrušil § 9 odst. 5 advokátního tarifu (paušální tarifní hodnota u advokáta ustanoveného opatrovníkem).
+- **Pl. ÚS 22/19** (= **28/2020 Sb.**); **Pl. ÚS 23/19** (= **43/2020 Sb.**); **Pl. ÚS 26/19** (= **176/2020 Sb.**) — navazující nálezy rušící další části § 9 odst. 5 advokátního tarifu.
+- **Pl. ÚS 17/21** (= **443/2021 Sb.**) — nález na návrh veřejného ochránce práv, který zrušil zbytek § 9 odst. 5 advokátního tarifu (mj. opatrovnictví osob stižených duševní poruchou).
 - **Pl. ÚS 32/25** (= **4/2026 Sb.**) — návazný nález k § 9 odst. 7 advokátního tarifu, který **zrušil část úpravy** o podpůrných opatřeních / svéprávnosti.
-- **Pl. ÚS 33/97** — ústavní ukotvení **povinnosti mlčenlivosti** advokáta jako součásti práva na obhajobu a právní pomoc.
-- **Pl. ÚS 4/14** — sjednocení judikatury **Nejvyššího soudu**; má dopad na pravidla advokátní praxe v civilním zastupování.
+- **IV. ÚS 662/23** (nález ze dne 21. 11. 2023) — ústavní ukotvení **povinnosti mlčenlivosti** advokáta jako součásti práva na soudní ochranu a právní pomoc.
 
 Tyto nálezy tvoří ústavní bezpečnostní pás komentáře — opřeme se o ně tam, kde výklad zákona vyžaduje ústavní výklad nebo kde Ústavní soud zrušil dílčí ustanovení.
 

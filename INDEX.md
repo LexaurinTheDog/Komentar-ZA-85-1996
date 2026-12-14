@@ -5,7 +5,7 @@ Aktuální znění k **1. 1. 2026** (zdroj: lokální výtah z e-Sbírky; konsol
 ## Metoda komentáře
 
 - **Hloubka:** plný výklad — smysl ustanovení, výklad pojmů, vazba na související předpisy (zejména advokátní tarif 177/1996, OZ 89/2012 — § 2430 příkaz / § 2586 dílo, Listina 2/1993 čl. 37 odst. 2, AML 253/2008, TŘ 141/1961 — § 85b prohlídka kanceláře, OSŘ 99/1963 — § 25 zastoupení), praktické dopady.
-- **Citace landmark věcí ÚS** (povolené): Pl.ÚS 33/97 mlčenlivost, Pl.ÚS 4/19=302/2019, 22/19=28/2020, 23/19=43/2020, 26/19=176/2020, 17/21=443/2021 (advokátní tarif § 9 odst. 5–7), Pl.ÚS 32/25=4/2026 (zrušení slov o podpůrných opatřeních a svéprávnosti). NS/NSS pouze obecným odkazem.
+- **Citace landmark věcí ÚS** (povolené): IV. ÚS 662/23 mlčenlivost, Pl.ÚS 4/19=302/2019, 22/19=28/2020, 23/19=43/2020, 26/19=176/2020, 17/21=443/2021 (advokátní tarif § 9 odst. 5), Pl.ÚS 32/25=4/2026 (zrušení slov o podpůrných opatřeních a svéprávnosti). NS/NSS pouze obecným odkazem.
 - **U každého komentovaného paragrafu je vloženo aktuální znění** zákona (citační blok `> **§ N**`); v Části III (Evropský advokát) jsou některé dlouhé citace zkráceny elipsami — pro úplné znění viz e-Sbírka.
 - **Pozor:** komentář není autoritativní právní názor; je orientačním průvodcem stavovským právem advokátů.
 
@@ -86,13 +86,13 @@ Aktuální znění k **1. 1. 2026** (zdroj: lokální výtah z e-Sbírky; konsol
 
 ## Klíčová judikatura ÚS
 
-- **Pl.ÚS 33/97** — povinnost mlčenlivosti advokáta (jádro chráněného vztahu)
-- **Pl.ÚS 4/19 = 302/2019** — kárná odpovědnost; § 9 odst. 5 AT
-- **Pl.ÚS 22/19 = 28/2020** — pokračování § 9 odst. 5 AT (likvidace PO)
+- **IV. ÚS 662/23** — povinnost mlčenlivosti advokáta (jádro chráněného vztahu)
+- **Pl.ÚS 4/19 = 302/2019** — § 9 odst. 5 AT (odměna advokáta-opatrovníka)
+- **Pl.ÚS 22/19 = 28/2020** — pokračování § 9 odst. 5 AT
 - **Pl.ÚS 23/19 = 43/2020** — § 9 odst. 5 AT
 - **Pl.ÚS 26/19 = 176/2020** — § 9 odst. 5 AT
-- **Pl.ÚS 17/21 = 443/2021** — § 9 odst. 7 AT (svéprávnost)
-- **Pl.ÚS 32/25 = 4/2026** — zrušení slov o podpůrných opatřeních a svéprávnosti v § 9 odst. 7 AT (věci likvidace PO zachovány)
+- **Pl.ÚS 17/21 = 443/2021** — zrušení zbytku § 9 odst. 5 AT
+- **Pl.ÚS 32/25 = 4/2026** — zrušení slov o podpůrných opatřeních, svéprávnosti a dalších agendách v § 9 odst. 7 AT
 
 ---
 

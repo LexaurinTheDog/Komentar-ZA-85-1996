@@ -23,7 +23,7 @@ Začněte v [INDEX.md](INDEX.md), který obsahuje úplný obsah, mapu klíčový
 
 ## Metoda
 
-Komentář byl sestaven AI asistentem (Claude) **výhradně z lokálních materiálů** — text zákona z e-Sbírky (znění k 1. 1. 2026) a doplňující komentáře k souvisejícím kodexům (zejména AT 177/1996, OZ 89/2012, EŘ 120/2001, DR 280/2009, TŘ 141/1961). **Nevyužívá živé právní databáze** (CODEXIS, ASPI, Beck-online). **Necituje konkrétní rozhodnutí NS/NSS** — kde je judikatura nezbytná, používá obecný odkaz; **výjimkou jsou veřejně známé landmark věci ÚS** (Pl.ÚS 33/97, 4/19, 22/19, 23/19, 26/19, 17/21, 32/25).
+Komentář byl sestaven AI asistentem (Claude) **výhradně z lokálních materiálů** — text zákona z e-Sbírky (znění k 1. 1. 2026) a doplňující komentáře k souvisejícím kodexům (zejména AT 177/1996, OZ 89/2012, EŘ 120/2001, DR 280/2009, TŘ 141/1961). **Nevyužívá živé právní databáze** (CODEXIS, ASPI, Beck-online). **Necituje konkrétní rozhodnutí NS/NSS** — kde je judikatura nezbytná, používá obecný odkaz; **výjimkou jsou veřejně známé landmark věci ÚS** (IV. ÚS 662/23, Pl.ÚS 4/19, 22/19, 23/19, 26/19, 17/21, 32/25).
 
 V Části III (Evropský advokát) jsou některé dlouhé citace § 35f–35r v rámci úsporného uvedení zkráceny elipsami — pro úplné znění viz e-Sbírka.
 

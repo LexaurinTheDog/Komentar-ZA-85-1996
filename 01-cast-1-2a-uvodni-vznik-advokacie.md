@@ -1,6 +1,6 @@
 # Část první + Část druhá (A) — Úvodní ustanovení a vznik advokátní praxe (§§ 1–19)
 
-> **Téma kapitoly:** Část první zákona č. 85/1996 Sb., o advokacii (dále jen „**ZA**" nebo „zákon"), vymezuje **postavení advokacie jako svobodného povolání**, definuje **výkon advokacie** a okruh osob oprávněných poskytovat právní služby (§§ 1–2a), zakotvuje **základní principy výkonu advokacie** (nezávislost, univerzalita) a **povinnost mlčenlivosti** v její objektivní podobě (důvěrnost informací — § 3a). Část druhá, Hlava první (§§ 4–10) potom buduje **organizačně-statusový rámec advokáta**: stanoví předpoklady pro zápis do seznamu advokátů vedeného Českou advokátní komorou (dále jen „**ČAK**" nebo „**Komora**"), institut **advokátní zkoušky**, **slibu advokáta**, povinného **pojištění odpovědnosti**, jakož i důvody **pozastavení výkonu advokacie** a **vyškrtnutí ze seznamu**. Hlava druhá (§§ 11–15f) upravuje **formy výkonu advokacie** (samostatně, ve sdružení, ve společnosti, v pracovním poměru, na základě smlouvy o trvalé spolupráci). Hlava třetí (§§ 16–19) otevírá oblast **práv a povinností advokáta** — povinnost jednat čestně a svědomitě, dodržovat profesní etiku, používat stavovský oděv, právo i povinnost přijímat klientelu a důvody pro **odmítnutí poskytnutí právních služeb** (kolize zájmů). Klíčové instituty kapitoly: **monopol advokátů na poskytování právních služeb za úplatu a soustavně** (§ 2), **důvěrnost advokátní komunikace** v objektivním pojetí (§ 3a — nálezová doktrína ÚS *Pl.ÚS 4/19* a navazujících), **univerzální zápis do seznamu advokátů** vázaný na vzdělání, koncipientskou praxi 3 roky, advokátní zkoušku, bezúhonnost a slib (§ 5), **kategorie zápisu** zohledňující evropské advokáty (§§ 5a–5c, transpozice směrnic 77/249/EHS a 98/5/ES), **vyškrtnutí ex lege** vs. **vyškrtnutí rozhodnutím Komory** (§§ 7a, 7b, 8), **pozastavení výkonu advokacie** (§§ 8a, 8b, 9), **formy organizace advokátní praxe** (§§ 11–15f) včetně omezení personální složky obchodních společností výhradně na advokáty (§ 15) a **povinné odmítnutí poskytnutí právních služeb pro střet zájmů** (§ 19). Kapitola položí stavovský základ pro hlavu čtvrtou (povinné pojištění, mlčenlivost — řeší další kapitola komentáře) i pro kárnou odpovědnost advokáta v části páté.
+> **Téma kapitoly:** Část první zákona č. 85/1996 Sb., o advokacii (dále jen „**ZA**" nebo „zákon"), vymezuje **postavení advokacie jako svobodného povolání**, definuje **výkon advokacie** a okruh osob oprávněných poskytovat právní služby (§§ 1–2a), zakotvuje **základní principy výkonu advokacie** (nezávislost, univerzalita) a **povinnost mlčenlivosti** v její objektivní podobě (důvěrnost informací — § 3a). Část druhá, Hlava první (§§ 4–10) potom buduje **organizačně-statusový rámec advokáta**: stanoví předpoklady pro zápis do seznamu advokátů vedeného Českou advokátní komorou (dále jen „**ČAK**" nebo „**Komora**"), institut **advokátní zkoušky**, **slibu advokáta**, povinného **pojištění odpovědnosti**, jakož i důvody **pozastavení výkonu advokacie** a **vyškrtnutí ze seznamu**. Hlava druhá (§§ 11–15f) upravuje **formy výkonu advokacie** (samostatně, ve sdružení, ve společnosti, v pracovním poměru, na základě smlouvy o trvalé spolupráci). Hlava třetí (§§ 16–19) otevírá oblast **práv a povinností advokáta** — povinnost jednat čestně a svědomitě, dodržovat profesní etiku, používat stavovský oděv, právo i povinnost přijímat klientelu a důvody pro **odmítnutí poskytnutí právních služeb** (kolize zájmů). Klíčové instituty kapitoly: **monopol advokátů na poskytování právních služeb za úplatu a soustavně** (§ 2), **důvěrnost advokátní komunikace** v objektivním pojetí (§ 3a), **univerzální zápis do seznamu advokátů** vázaný na vzdělání, koncipientskou praxi 3 roky, advokátní zkoušku, bezúhonnost a slib (§ 5), **kategorie zápisu** zohledňující evropské advokáty (§§ 5a–5c, transpozice směrnic 77/249/EHS a 98/5/ES), **vyškrtnutí ex lege** vs. **vyškrtnutí rozhodnutím Komory** (§§ 7a, 7b, 8), **pozastavení výkonu advokacie** (§§ 8a, 8b, 9), **formy organizace advokátní praxe** (§§ 11–15f) včetně omezení personální složky obchodních společností výhradně na advokáty (§ 15) a **povinné odmítnutí poskytnutí právních služeb pro střet zájmů** (§ 19). Kapitola položí stavovský základ pro hlavu čtvrtou (povinné pojištění, mlčenlivost — řeší další kapitola komentáře) i pro kárnou odpovědnost advokáta v části páté.
 
 ---
 
@@ -174,7 +174,7 @@ Toto ustanovení legitimuje výkon právních služeb zaměstnancem ve prospěch
 Postavení podnikového právníka má pro českou advokátní praxi tři významné důsledky:
 
 - **Nepodléhá kárné odpovědnosti ČAK** — vykonává pracovní povinnosti dle ZP.
-- **Není vázán mlčenlivostí advokáta dle § 21 ZA** — vázán je toliko mlčenlivostí dle ZP a smluvními NDA; jeho komunikace tedy **není** chráněna důvěrností advokát–klient ve smyslu § 3a ZA a evropského pojetí *legal professional privilege* (LPP). To dlouhodobě komplikuje zejména pozici interních právních týmů v řízeních ÚOHS o porušení soutěžního práva, kde EK i SDEU od rozhodnutí *Akzo Nobel* (C-550/07 P) trvají na vyloučení interních právníků z LPP. **Pl.ÚS 4/19** ze 14. 5. 2019 však pro vnitrostátní právní úpravu posílil ochranu advokátního privilegia ve vztahu mezi advokátem a klientem — pro in-house však tato ochrana nadále nedopadá.
+- **Není vázán mlčenlivostí advokáta dle § 21 ZA** — vázán je toliko mlčenlivostí dle ZP a smluvními NDA; jeho komunikace tedy **není** chráněna důvěrností advokát–klient ve smyslu § 3a ZA a evropského pojetí *legal professional privilege* (LPP). To dlouhodobě komplikuje zejména pozici interních právních týmů v řízeních ÚOHS o porušení soutěžního práva, kde EK i SDEU od rozhodnutí *Akzo Nobel* (C-550/07 P) trvají na vyloučení interních právníků z LPP. Na in-house právníky ochrana advokátního privilegia nedopadá.
 - **Po vystoupení do externí praxe nemůže přenášet znalost klientových záležitostí jako advokátní mlčenlivost** — ale je vázán smluvní mlčenlivostí a § 1730 obč. zák. (předsmluvní důvěrnost).
 
 #### Zákaz pokoutnictví a zprostředkování (odst. 3)
@@ -249,10 +249,6 @@ Ustanovení formuluje **základní právo klienta** zvolit si advokáta dle vlas
 
 § 2a doplňuje monopol advokátů z § 2 jako jeho funkční protějšek: má-li advokát právní monopol na soustavné placené poskytování právních služeb, klient musí mít garantováno **právo svobodně si zvolit konkrétního advokáta**. Bez této možnosti by reglementace povolání advokáta nabývala protisoutěžního charakteru. **SDEU** v rozhodnutí *Wouters* (C-309/99) i v navazujících případech (*Cipolla*, C-94/04, *Ordem dos Técnicos Oficiais de Contas*, C-1/12) opakovaně potvrdil, že profesní reglementace advokátů je slučitelná s primárním právem EU pouze za podmínky, že zachovává soutěžní prostor mezi advokáty a klientovu volbu mezi nimi.
 
-#### Pl.ÚS 32/25 — derogační nález k podpůrným opatřením v § 8 ZA
-
-V této souvislosti je třeba upozornit na **nález Pl.ÚS 32/25** (publikovaný v částce 4/2026 Sb.), jímž ÚS zrušil ve výčtu důvodů pro vyškrtnutí ze seznamu advokátů slova týkající se podpůrných opatření při narušení schopnosti právně jednat (§ 7b odst. 1 písm. c) ve znění před účinností nálezu). Důvodem byla nepřiměřenost zásahu do svobody povolání (čl. 26 LZPS): zatímco omezení svéprávnosti je dnes již subsidiárním opatřením, podpůrná opatření dle § 38 a násl. obč. zák. (po novele 192/2021 Sb.) nesměřují k zbavení právní subjektivity. Nálezem ÚS posílil **kontinuitu výkonu povolání** osob, jejichž schopnost právně jednat je toliko podpořena (např. nápomocí při rozhodování); nadále je možno reagovat pozastavením, nikoli automatickým vyškrtnutím. Nález má dopad i na výklad § 2a — posiluje totiž volbu klienta zachovat si svého advokáta i v situacích, kdy advokát čelí dílčí životní obtížnosti.
-
 #### F. Kazuistika
 
 **1. Modelová situace.** Klient K. je v civilním sporu zastoupen advokátem A. Po čtyřech měsících ztratí ke svému advokátovi důvěru a chce ho v průběhu řízení nahradit advokátem B. Advokát A však tvrdí, že má s klientem uzavřenu smlouvu na celé řízení a že klient nemůže „odejít uprostřed". V paralelní trestní věci je témuž klientovi soudem ustanoven obhájce ex offo C., ačkoli si klient přál obhájce B. Důkazy: smlouva o poskytování právních služeb, výpověď příkazu, procesní spis.
@@ -312,7 +308,7 @@ Klient má kdykoli právo zvolit si a změnit advokáta; advokát jej nesmí zad
 
 Nezávislost advokáta je jedním z **konstitutivních principů advokacie** a jako taková je chráněna na ústavní úrovni jako součást práva na právní pomoc (čl. 37 odst. 2 LZPS) a práva na spravedlivý proces (čl. 36 LZPS). Nezávislost má **tři dimenze**:
 
-1. **Nezávislost na státu** — advokát není orgánem státu, není ovládán mocí výkonnou ani soudní; výkon advokacie je svobodným povoláním. **Pl.ÚS 22/19** ze 26. 1. 2021 (kárný řád ČAK) potvrdil ústavní nezávislost ČAK i jejích kárných orgánů jako záruku nezávislosti advokáta.
+1. **Nezávislost na státu** — advokát není orgánem státu, není ovládán mocí výkonnou ani soudní; výkon advokacie je svobodným povoláním.
 2. **Nezávislost na klientovi** — advokát není „prodloužená ruka" klienta; je vázán **právními a stavovskými předpisy nad pokyny klienta**. Pokyn klienta v rozporu s právním nebo stavovským předpisem advokát nesplní (rozvedeno v § 16 odst. 1 ZA). Klasický příklad: pokyn klienta k uplatnění obstrukčních námitek bez právní opory — advokát je odmítne a poučí klienta o tom, proč.
 3. **Nezávislost na třetích osobách** — advokát nesmí být ovlivňován jinými advokáty (s výjimkou organizační podřízenosti zaměstnaného advokáta dle § 15a ZA, kde však je nezávislost rovněž zachována — § 15a odst. 6), médii, politickými stranami, sponzory atd.
 
@@ -350,7 +346,7 @@ Praktický význam: česká pobočka mezinárodní advokátní kanceláře můž
 - *Komentované ustanovení:* § 3 odst. 1 ZA (nezávislost, hierarchie vázanosti: nejprve právní/stavovské předpisy, v jejich mezích pokyny klienta), odst. 2 (univerzalita), odst. 3 (výjimka § 5a).
 - *Související ustanovení téhož zákona:* § 16 odst. 1 (hájit zájmy klienta), § 5a odst. 2 (omezení rozsahu), § 17 (důstojnost stavu), § 24 (odpovědnost za škodu).
 - *Související předpisy:* Etický kodex ČAK (usn. představenstva č. 1/1997 Věstníku); čl. 36, 37 odst. 2 LZPS.
-- *Judikatura:* ÚS Pl.ÚS-st. 42/15 (smyslem zastoupení advokátem je chránit práva klienta a poslouchat jeho příkazy — § 3 odst. 1, § 16 odst. 1); Pl.ÚS 22/19 (ústavní nezávislost ČAK).
+- *Judikatura:* ÚS Pl.ÚS-st. 42/15 (smyslem zastoupení advokátem je chránit práva klienta a poslouchat jeho příkazy — § 3 odst. 1, § 16 odst. 1).
 
 **4. Subsumpce.** Pokyn klienta k obstrukčním námitkám a urážkám soudce je v rozporu s právními předpisy a Etickým kodexem → spadá mimo „meze", v nichž je advokát pokyny vázán → advokát jej splnit **nesmí** a nesmění tím povinnost hájit zájmy klienta. Poradenství v českém právu advokátem dle § 5a překračuje jeho omezený rozsah dle odst. 3 a § 5a odst. 2.
 
@@ -394,14 +390,14 @@ Advokát je nezávislý a vázán nejprve právními a stavovskými předpisy a 
 
 § 3a byl do zákona vložen **novelou č. 286/2021 Sb.** (s účinností od 1. 1. 2022) a představuje **nejvýznamnější kvalitativní změnu úpravy mlčenlivosti** za dobu existence ZA. Před touto novelou byla mlčenlivost upravena pouze jako **subjektivní povinnost advokáta** (§ 21 ZA) — povinnost mlčet o tom, co se dozvěděl při výkonu advokacie. Pojem „důvěrnost informací" jako objektivní vlastnost samotných informací (chráněný „objekt") chyběl.
 
-Reformou byla **přejata nálezová doktrína ÚS** (zejména **Pl.ÚS 4/19** ze 14. 5. 2019), která dovodila, že:
+Reforma vychází z pojetí, podle něhož:
 
 - **mlčenlivost advokáta** je **právem klienta** (nikoli toliko povinností advokáta);
 - proto **chrání informaci samotnou**, nikoli jen postoj advokáta k ní;
 - proto se vztahuje **na všechny osoby**, jež se s ní dostanou do styku — nejen na advokáta;
 - a její porušení (např. neoprávněné nahlédnutí, zneužití, šíření) je proto **objektivním protiprávním stavem**, nikoliv toliko porušením stavovské povinnosti advokáta.
 
-Doktrína Pl.ÚS 4/19 byla rozvinuta v navazujících nálezech (**Pl.ÚS 22/19, 23/19, 26/19** k novele kárného řádu a procesnímu postavení advokáta) a § 3a tuto judikaturu transponoval do textu zákona.
+Že mlčenlivost slouží především k ochraně zájmů klienta, zdůraznil Ústavní soud např. v nálezu IV. ÚS 662/23 ze dne 21. 11. 2023 (body 25 a 31).
 
 #### Co je „důvěrná informace" (odst. 1)
 
@@ -430,7 +426,7 @@ Odst. 3 ukládá **každému**, kdo informaci získá (advokát, ne-advokát, so
 - § 21 — **advokát jako garant** chráněnosti;
 - § 85b tr. ř. (resp. obdoba pro daňové, správní řízení) — **procesní záruka** ochrany v okamžiku, kdy zástupce ČAK dohlíží nad prohlídkou prostor advokáta.
 
-Tento třípilířový systém byl předmětem **Pl.ÚS 4/19** (zachování přítomnosti zástupce ČAK při prohlídce — protiústavní byly procesní úpravy oslabující tuto záruku) a navazujících nálezů, jež do textu zákona promítla výše uvedená novela. Praktický význam: orgány činné v trestním řízení (resp. správce daně, ÚOHS, NSA) **nesmí** zaznamenat, kopírovat ani jinak zpracovat dokumenty obsahující informace dle § 3a, ledaže o nich rozhodne soud v procesu podle § 85b tr. ř. (či obdobně). Porušení této procesní záruky vede k nepoužitelnosti důkazu (§ 89 odst. 3 tr. ř. — princip plodů otráveného stromu).
+Praktický význam tohoto třípilířového systému: orgány činné v trestním řízení (resp. správce daně, ÚOHS, NSA) **nesmí** zaznamenat, kopírovat ani jinak zpracovat dokumenty obsahující informace dle § 3a, ledaže o nich rozhodne soud v procesu podle § 85b tr. ř. (či obdobně). Porušení této procesní záruky vede k nepoužitelnosti důkazu (§ 89 odst. 3 tr. ř. — princip plodů otráveného stromu).
 
 > **Praktický pokyn:** v kárné praxi ČAK je porušení § 3a v poslední době nejčastěji vytýkáno v případech, kdy advokát nešifruje e-mailovou komunikaci s klientem v citlivých věcech, ukládá důvěrné dokumenty v nezabezpečených cloudových úložištích bez patřičných ujednání s providerem, nebo nedbale označuje spis předávaný kurýrovi/archivační službě. Doporučená praxe: end-to-end šifrování, EU-based cloud provider s DPA dle GDPR a klauzulemi o mlčenlivosti, fyzické přepravy spisu jen s vyznačením „důvěrné — advokátní spis".
 
@@ -446,7 +442,7 @@ Tento třípilířový systém byl předmětem **Pl.ÚS 4/19** (zachování př�
 - *Komentované ustanovení:* § 3a ZA — objektivní pojetí důvěrnosti (chrání informaci samotnou), odst. 2 (označovací povinnost u třetích osob), odst. 3 (zákaz zneužití každým, kdo informaci získá).
 - *Související ustanovení téhož zákona:* § 21 ZA (subjektivní povinnost mlčenlivosti advokáta), § 21 odst. 9 písm. a) (okruh osob).
 - *Související předpisy:* § 85b tr. ř. (prohlídka prostor advokáta za účasti zástupce ČAK), obdobně § 84 odst. 3 DŘ; § 89 odst. 3 tr. ř. (nepoužitelnost důkazu); GDPR (DPA s providerem).
-- *Judikatura:* ÚS Pl.ÚS 4/19 (mlčenlivost je právem klienta, chrání informaci a působí vůči všem; zachování přítomnosti zástupce ČAK při prohlídce); navazující Pl.ÚS 22/19, 23/19, 26/19.
+- *Judikatura:* ÚS IV. ÚS 662/23 (mlčenlivost advokáta jako součást práva na soudní ochranu a právní pomoc; slouží k ochraně zájmů klienta).
 
 **4. Subsumpce.** Komunikace A s klientem a koncept stanoviska jsou informace dle § 3a odst. 1 (důvěrnost je v zájmu klienta). U archivační firmy a cloud providera (třetí osoby) je ochrana dle odst. 2 vázána na **výslovné označení** — neoznačené spisy ochranu nepožívají automaticky. Novinář, byť není advokát, podléhá zákazu odst. 3 (nesmí informaci zneužít/prozradit bez zákonného důvodu či souhlasu klienta).
 
@@ -456,7 +452,7 @@ Tento třípilířový systém byl předmětem **Pl.ÚS 4/19** (zachování př�
 
 #### G. Protiargumenty a rizika
 
-- *Protiargument:* „Mlčenlivost je jen povinností advokáta, na třetí osoby a novináře nedopadá." Neutralizace: § 3a (po Pl.ÚS 4/19) konstruuje důvěrnost objektivně — chrání informaci vůči komukoli (odst. 3).
+- *Protiargument:* „Mlčenlivost je jen povinností advokáta, na třetí osoby a novináře nedopadá." Neutralizace: § 3a konstruuje důvěrnost objektivně — chrání informaci vůči komukoli (odst. 3).
 - *Protiargument:* „Neoznačené spisy u archivační firmy jsou stejně chráněny." Neutralizace: odst. 2 podmiňuje ochranu u třetích osob výslovným označením; to je legislativní kompromis s právní jistotou třetích osob.
 - Slabé místo: nedbalé zabezpečení (nešifrovaná komunikace, cloud bez DPA, neoznačené spisy) je v kárné praxi ČAK nejčastěji vytýkaným pochybením — riziko nese advokát.
 
@@ -505,8 +501,7 @@ Seznam advokátů má **konstitutivní i deklaratorní povahu**: jako zdroj veř
 
 #### Komora — Česká advokátní komora
 
-Definici Komory ZA neobsahuje samostatně, ale buduje ji prostřednictvím části páté (§§ 40 a násl.). Komora je **samosprávná stavovská organizace** advokátů zřízená přímo zákonem, se sídlem v Praze, vykonávající veřejnou moc v rozsahu daném zákonem (vede seznam advokátů, organizuje advokátní zkoušky, vede kárná řízení, vydává stavovské předpisy atd.). Své postavení jako veřejnoprávní korporace stavovské povahy si Komora opakovaně obhájila před ÚS — zejména v souvislosti s ústavními stížnostmi proti kárným rozhodnutím (Pl.ÚS 22/19, 23/19, 26/19 ze dne 26. 1. 2021).
-
+Definici Komory ZA neobsahuje samostatně, ale buduje ji prostřednictvím části páté (§§ 40 a násl.). Komora je **samosprávná stavovská organizace** advokátů zřízená přímo zákonem, se sídlem v Praze, vykonávající veřejnou moc v rozsahu daném zákonem (vede seznam advokátů, organizuje advokátní zkoušky, vede kárná řízení, vydává stavovské předpisy atd.). 
 > **Praktická poznámka — slovenská a evropská obdoba:** slovenský Zákon o advokácii (zák. č. 586/2003 Z. z.) má prakticky shodnou definici (§ 2 — advokátem je ten, kdo je zapsán v seznamu advokátů Slovenské advokátní komory). V německém *Bundesrechtsanwaltsordnung* je advokát definován jako „nezávislý orgán správy spravedlnosti" (*unabhängiges Organ der Rechtspflege*, § 1 BRAO) — definice akcentuje funkční postavení advokáta, nikoli toliko formální zápis. České právo zvolilo formálně-statusový model jako jednodušší a procesně robustnější.
 
 #### F. Kazuistika
@@ -597,7 +592,7 @@ Přehled deseti podmínek (písm. a) – j)):
 
 | Pís. | Podmínka | Klíčové rysy / praxe |
 |---|---|---|
-| a) | **Plná svéprávnost** | Standardně po dosažení zletilosti (§ 30 obč. zák.). Vyžadována i u absolventů, kteří doposud byli pod podpůrnými opatřeními — viz nález Pl.ÚS 32/25 |
+| a) | **Plná svéprávnost** | Standardně po dosažení zletilosti (§ 30 obč. zák.). Podpůrná opatření (§ 38 a násl. obč. zák.) svéprávnost neomezují |
 | b) | **Magisterské VŠ vzdělání v oboru právo** | (i) v ČR (typicky Mgr. PrF UK, MU, UPOL, ZČU), (ii) v zahraničí, pokud uznáno mezinárodní smlouvou (typicky bratislavská PrF UK pro absolventy se slovenskou aprobací) nebo individuálně uznáno MŠMT podle zák. č. 111/1998 Sb. |
 | c) | **Tříletá koncipientská praxe** | Vykonávána u advokáta nebo společnosti (§ 38); částečně lze nahradit jinou právní praxí podle § 6 odst. 2 ZA |
 | d) | **Bezúhonnost** | Definována odkazem (typicky absence záznamu v rejstříku trestů pro úmyslný trestný čin) — viz § 6 výklad |
@@ -608,11 +603,11 @@ Přehled deseti podmínek (písm. a) – j)):
 | i) | **Úhrada vstupního poplatku** | Max. 10 000 Kč (aktuálně 8 000 Kč dle aktuálního usn. představenstva ČAK); přečerpání zakládá důvod pro nezápis |
 | j) | **Složený slib** | Verbální slib v ruce předsedy ČAK — viz § 8 výklad níže |
 
-#### Plná svéprávnost (písm. a) — dotčeno nálezem Pl.ÚS 32/25
+#### Plná svéprávnost (písm. a)
 
 Žadatel musí být **plně svéprávný** ve smyslu § 15 a § 30 obč. zák. Před účinností novely 192/2021 Sb. byla problémovou kategorií osoba s **omezenou svéprávností**, jež nemohla být advokátem. Po reformě institutu podpůrných opatření (nápomoc při rozhodování, zastoupení členem domácnosti, opatrovnictví s podpůrnými opatřeními) vznikla otázka, zda i tato podpora vylučuje výkon advokacie.
 
-**Nález Pl.ÚS 32/25** (publ. 4/2026 Sb.) konstatoval, že **podpůrná opatření** v advokátní praxi automaticky nevylučují — zrušil proto v § 7b odst. 1 písm. c) slova, jež je dříve zahrnovala mezi důvody vyškrtnutí. Praktický dopad: drobné podpůrné opatření (např. nápomoc při rozhodování dle § 45 obč. zák.) nevede k automatickému zániku oprávnění; pouze plné omezení svéprávnosti (nyní výjimečné) má důsledek vyškrtnutí.
+**Podpůrná opatření** svéprávnost neomezují, a výkon advokacie proto automaticky nevylučují — § 7b odst. 1 písm. c) váže vyškrtnutí jen na omezení svéprávnosti rozhodnutím soudu. Praktický dopad: drobné podpůrné opatření (např. nápomoc při rozhodování dle § 45 obč. zák.) nevede k automatickému zániku oprávnění; pouze plné omezení svéprávnosti (nyní výjimečné) má důsledek vyškrtnutí.
 
 #### Vzdělání (písm. b) — český Mgr. nebo srovnatelné
 
@@ -705,7 +700,6 @@ Slib se skládá osobně před předsedou Komory (popř. místopředsedou nebo j
 - *Komentované ustanovení:* § 5 odst. 1 ZA (deset kumulativních podmínek) a odst. 2 (pravidla započítávání praxe — kratší úvazek prodlužuje, nepřítomnost nad 70 dnů ročně prodlužuje).
 - *Související ustanovení téhož zákona:* § 6 (alternativní praxe a zkoušky), § 38 (koncipient a školitel), § 7 (zkouška a slib), § 15a (zaměstnaný advokát — výjimka neslučitelnosti).
 - *Související předpisy:* zák. č. 111/1998 Sb. (uznání vzdělání); § 30 obč. zák. (svéprávnost); zák. č. 235/2004 Sb. (DPH po zápisu).
-- *Judikatura / doktrína:* nález Pl.ÚS 32/25 (podpůrná opatření automaticky nevylučují svéprávnost pro účely advokacie).
 
 **4. Subsumpce.** Doba na poloviční úvazek (14 měsíců) se **poměrně prodlužuje** — fakticky odpovídá 7 měsícům „plné" praxe; omluvená nepřítomnost nad 70 dnů ročně (zde 100) prodlužuje praxi o přesahujících 30 dnů. Po přepočtu nemusí být tříletá doba naplněna → praxe se prodlužuje. Pracovní poměr na **vědeckou činnost** na fakultě spadá pod výjimku písm. g) bodu 3 → zápisu nebrání.
 
@@ -1459,7 +1453,7 @@ Tato dichotomie je významná z procesního hlediska: u **ex lege** vyškrtnutí
 |---|---|---|
 | a) | Úmrtí advokáta | Ke dni úmrtí |
 | b) | Prohlášení za mrtvého | Ke dni právní moci rozhodnutí soudu |
-| c) | Omezení svéprávnosti | Ke dni právní moci (po Pl.ÚS 32/25: bez podpůrných opatření) |
+| c) | Omezení svéprávnosti | Ke dni právní moci (podpůrná opatření nestačí) |
 | d) | Kárné vyškrtnutí | Ke dni právní moci rozhodnutí |
 | e) | Konkurs vůči advokátovi | Ke dni právní moci rozhodnutí o prohlášení konkursu |
 | f) | Konkurs vůči společnosti / zahr. společnosti, jejímž je společníkem | Stejně |
@@ -1469,13 +1463,13 @@ Tato dichotomie je významná z procesního hlediska: u **ex lege** vyškrtnutí
 
 Fakticky nejjednodušší typy. Při úmrtí advokáta je třeba ihned řešit **zástup advokáta** (§ 27 ZA — určení zástupce Komorou) a **vypořádání advokátní praxe** (spisy, úschovy, klienti). Pokud zemřelý advokát zanechal pozůstalost zahrnující advokátní praxi (sídlo, IT, archív), dědicové **nemohou** v praxi pokračovat — advokátní praxe je vázána na osobní oprávnění advokáta, jež zaniká úmrtím. Dědicové však mají nárok na vypořádací podíl v případě, že byl zemřelý společníkem společnosti (§ 15 odst. 6 ZA — vyplacení vypořádacího podílu, pokud dědicem není advokát).
 
-#### Omezení svéprávnosti (písm. c) — derogační dopad Pl.ÚS 32/25
+#### Omezení svéprávnosti (písm. c)
 
-Před nálezem Pl.ÚS 32/25 (publ. 4/2026 Sb.) bylo znění širší — zahrnovalo i případy podpůrných opatření při narušení schopnosti právně jednat. **ÚS toto rozšíření zrušil** jako protiústavní zásah do svobody povolání: drobná podpůrná opatření (nápomoc při rozhodování, zastoupení členem domácnosti) nemají vést k automatickému zániku oprávnění advokáta. Po nálezu se k vyškrtnutí dle písm. c) vyžaduje plné omezení svéprávnosti (§ 57 obč. zák.).
+Důvodem vyškrtnutí je jen **omezení svéprávnosti** rozhodnutím soudu (§ 57 obč. zák.). Podpůrná opatření (nápomoc při rozhodování, zastoupení členem domácnosti) svéprávnost neomezují, a nevedou proto k automatickému zániku oprávnění advokáta.
 
 #### Kárné vyškrtnutí (písm. d)
 
-Nejtěžší kárné opatření (§ 32 odst. 3 písm. e) ZA), ukládá ho kárný senát ČAK v případech nejzávažnějšího kárného provinění advokáta (typicky: defraudace klientových peněz; opakované hrubé porušení mlčenlivosti; účast na trestné činnosti klienta). **Pl.ÚS 26/19** (a navazující) potvrdily ústavnost kárného řízení a jeho disciplinárně-trestní povahy; advokát se může proti rozhodnutí bránit rozkladem a poté správní žalobou.
+Nejtěžší kárné opatření (§ 32 odst. 3 písm. e) ZA), ukládá ho kárný senát ČAK v případech nejzávažnějšího kárného provinění advokáta (typicky: defraudace klientových peněz; opakované hrubé porušení mlčenlivosti; účast na trestné činnosti klienta). Advokát se může proti rozhodnutí bránit rozkladem a poté správní žalobou.
 
 #### Konkurs (písm. e, f)
 
@@ -1513,27 +1507,26 @@ Komora zaznamená vyškrtnutí **bez odkladu, nejpozději do 1 měsíce** od chv
 - *Komentované ustanovení:* § 7b ZA — sedm důvodů vyškrtnutí ex lege (odst. 1) a záznam s vyrozuměním (odst. 2).
 - *Související ustanovení téhož zákona:* § 5 odst. 1 písm. f) (pětiletá karence pro znovuzápis po konkursu), § 15 (advokátní společnost), § 27 (zástup), § 56a (úschovy), § 5 odst. 1 písm. a) (svéprávnost).
 - *Související předpisy:* insolvenční zákon (prohlášení konkursu); § 57 obč. zák. (omezení svéprávnosti); § 38 a násl. obč. zák. (podpůrná opatření, novela 192/2021 Sb.).
-- *Judikatura:* nález Pl.ÚS 32/25 (publ. 4/2026 Sb.) — derogace rozšíření důvodu vyškrtnutí o podpůrná opatření při narušení schopnosti právně jednat (čl. 26 LZPS).
 
-**4. Subsumpce.** Konkurs vůči advokátní společnosti naplňuje **objektivně** znak § 7b odst. 1 písm. f) — vyškrtnut je **každý společník** bez ohledu na osobní zavinění; jde o vázané ex lege vyškrtnutí. Drobné **podpůrné opatření** u Z. **nenaplňuje** písm. c) — po nálezu Pl.ÚS 32/25 vyžaduje vyškrtnutí plné omezení svéprávnosti (§ 57 obč. zák.), nikoli pouhou nápomoc.
+**4. Subsumpce.** Konkurs vůči advokátní společnosti naplňuje **objektivně** znak § 7b odst. 1 písm. f) — vyškrtnut je **každý společník** bez ohledu na osobní zavinění; jde o vázané ex lege vyškrtnutí. Drobné **podpůrné opatření** u Z. **nenaplňuje** písm. c) — vyškrtnutí vyžaduje omezení svéprávnosti (§ 57 obč. zák.), nikoli pouhou nápomoc.
 
-**5. Řešení.** V. je vyškrtnut ex lege (písm. f); Komora provede záznam a řeší zástup a úschovy (§ 27, § 56a). Po 5 letech od vyškrtnutí a pravomocném skončení insolvenčního řízení může V. znovu žádat o zápis (§ 5 odst. 1 písm. f). Z. **vyškrtnut není** — drobné podpůrné opatření po Pl.ÚS 32/25 nevede k zániku oprávnění; lze nanejvýš zvážit pozastavení.
+**5. Řešení.** V. je vyškrtnut ex lege (písm. f); Komora provede záznam a řeší zástup a úschovy (§ 27, § 56a). Po 5 letech od vyškrtnutí a pravomocném skončení insolvenčního řízení může V. znovu žádat o zápis (§ 5 odst. 1 písm. f). Z. **vyškrtnut není** — drobné podpůrné opatření nevede k zániku oprávnění; lze nanejvýš zvážit pozastavení.
 
 **6. Varianty.** (a) Kdyby vůči advokátovi samému (nikoli společnosti) byl prohlášen konkurs, šlo by o písm. e) se stejným následkem. (b) Kdyby Z. byl plně omezen ve svéprávnosti, vyškrtnutí dle písm. c) by nastalo ke dni právní moci rozhodnutí.
 
 #### G. Protiargumenty a rizika
 
 - *Protiargument:* „Společník bez osobního zavinění nemá být vyškrtnut." Neutralizace: znění písm. f) je objektivní a vázané; zákonodárce je udržel pro stabilitu advokátní praxe, byť je kritizováno jako tvrdé.
-- *Protiargument:* „Každé omezení svéprávnosti vede k vyškrtnutí." Neutralizace: po Pl.ÚS 32/25 vyškrtnutí dle písm. c) vyžaduje plné omezení svéprávnosti, nikoli podpůrná opatření.
+- *Protiargument:* „Každé omezení svéprávnosti vede k vyškrtnutí." Neutralizace: vyškrtnutí dle písm. c) vyžaduje omezení svéprávnosti rozhodnutím soudu, podpůrná opatření nestačí.
 - Slabé místo: konkurs vůči společnosti dopadá i na nevinné společníky; riziko nese každý společník — vhodná je smluvní a pojistná ochrana a sledování finanční kondice společnosti.
 
 #### H. Praktický závěr
 
-§ 7b stanoví sedm objektivních důvodů vyškrtnutí ex lege; Komora u nich vydává jen záznam. Konkurs vůči advokátovi i společnosti vyškrtává automaticky, podpůrná opatření (po Pl.ÚS 32/25) nikoli.
+§ 7b stanoví sedm objektivních důvodů vyškrtnutí ex lege; Komora u nich vydává jen záznam. Konkurs vůči advokátovi i společnosti vyškrtává automaticky, podpůrná opatření nikoli.
 
 **Checklist (advokát / společník / ČAK):**
 - [ ] Nastal některý z taxativních důvodů § 7b odst. 1 (úmrtí, mrtvost, omezení svéprávnosti, kárné, konkurs, žádost)?
-- [ ] Jde u svéprávnosti o plné omezení, nebo jen podpůrné opatření (Pl.ÚS 32/25)?
+- [ ] Jde u svéprávnosti o plné omezení, nebo jen podpůrné opatření?
 - [ ] Byl proveden záznam a vyrozumění (advokát u písm. d–g, osoby blízké u a–c)?
 - [ ] Je zajištěn zástup a vypořádání úschov (§ 27, § 56a)?
 
@@ -1802,7 +1795,6 @@ Advokát **kdykoli** může požádat o pozastavení (typicky před delší rodi
 - *Komentované ustanovení:* § 8b odst. 1 písm. b) (konkurs společnosti), písm. d) (vazba), písm. g) (reflexní pozastavení zaměstnaného advokáta); § 8b odst. 2 (záznam do 1 měsíce, deklaratorní povaha).
 - *Související ustanovení téhož zákona:* § 7b odst. 1 písm. e), f) (vyškrtnutí pro konkurs — paralelita), § 8 odst. 1 (diskreční vyškrtnutí), § 9a (důsledky pozastavení), § 15a (zaměstnaný advokát), § 24a (pojištění trvá i při pozastavení).
 - *Související předpisy:* zák. č. 182/2006 Sb. (insolvenční zákon) — okamžik účinků prohlášení konkursu; § 67 a násl. tr. ř. (vazba, vykonatelnost rozhodnutí).
-- *Judikatura:* k povaze pozastavení v kárné/profesní rovině srov. nálezy ÚS k kárné odpovědnosti advokátů (Pl.ÚS 4/19 a další) — pozastavení je profesní opatření, nikoli trest, a neporušuje presumpci neviny.
 
 **4. Subsumpce.** Pozastavení nastává **ex lege**, tj. přímo ze zákona k zákonem určenému dni, nezávisle na úkonu Komory. U A nastalo pozastavení pro vazbu dnem vykonatelnosti rozhodnutí o vzetí do vazby (10. 3. — písm. d) a pro konkurs s.r.o. dnem účinků prohlášení (10. 3. — písm. b). U B nastalo pozastavení dnem, kdy bylo pozastaveno oprávnění jeho zaměstnavatele (10. 3. — písm. g). Záznam Komory z 5. dubna je pouze **deklaratorní** — nezakládá ani neposouvá účinky pozastavení.
 
@@ -1903,7 +1895,7 @@ Toto je **významný procesní nástroj** kárného žalobce (předseda kontroln
 
 Pozastavení trvá **maximálně do právní moci kárného rozhodnutí**.
 
-Toto ustanovení bylo předmětem **ústavní stížnosti Pl.ÚS 4/19**, **Pl.ÚS 22/19, 23/19, 26/19** (kárná odpovědnost advokátů). ÚS opakovaně potvrdil, že **kárná odpovědnost** je legitimním nástrojem profesní autoregulace a že pozastavení v kárném řízení **není** porušením presumpce neviny — jde o **profesní opatření**, nikoli o trest.
+**Kárná odpovědnost** je legitimním nástrojem profesní autoregulace a pozastavení v kárném řízení **není** porušením presumpce neviny — jde o **profesní opatření**, nikoli o trest.
 
 #### Záznam pozastavení (odst. 4)
 
@@ -1919,7 +1911,6 @@ Pozastavení Komora zaznamená **bez odkladu, nejpozději do 1 měsíce** od vyk
 - *Komentované ustanovení:* § 9 odst. 1 písm. a) (neslučitelná činnost — obligatorní), odst. 2 písm. a) (trestní stíhání ohrožující důvěru — fakultativní), odst. 3 písm. a) (závažné kárné provinění — na návrh kárného žalobce).
 - *Související ustanovení téhož zákona:* § 8a (dvě cesty pozastavení), § 9a (důsledky), § 9b (zánik), § 44 odst. 3, § 46 odst. 3 a § 51 odst. 2 (kárný žalobce), § 55 odst. 7 (opravné prostředky).
 - *Související předpisy:* zák. č. 141/1961 Sb. (tr. ř.) — obžaloba, zahájení stíhání; zákon o jednacím řádu PS k mandátu poslance.
-- *Judikatura:* Pl.ÚS 4/19, Pl.ÚS 22/19, 23/19, 26/19 — kárná odpovědnost advokátů; ÚS potvrdil, že pozastavení v kárném řízení je profesní opatření, nikoli trest, a neporušuje presumpci neviny.
 
 **4. Subsumpce.** Mandát poslance jako takový nezakládá automaticky pracovní/služební poměr; rozhodující je, zda jde o „činnost neslučitelnou s výkonem advokacie" dle odst. 1 písm. a). Trestní stíhání spadá pod odst. 2 písm. a) — pozastavení je **fakultativní** a podmíněné tím, že okolnosti „ohrožují důvěru v další řádný výkon advokacie". Návrh kárného žalobce směřuje pod odst. 3 písm. a) — opět **fakultativní**, podmíněné závažností. Souvislost trestného činu s advokátní praxí (zpronevěra klientských prostředků) ohrožení důvěry zakládá.
 
@@ -1930,7 +1921,7 @@ Pozastavení Komora zaznamená **bez odkladu, nejpozději do 1 měsíce** od vyk
 #### G. Protiargumenty a rizika
 
 - **„Trestní stíhání automaticky vede k pozastavení."** Nesprávné u odst. 2 — jde o diskreční pozastavení podmíněné ohrožením důvěry; mechanické pozastavení každého stíhaného advokáta by bylo nezákonné.
-- **„Pozastavení v kárném řízení porušuje presumpci neviny."** Neutralizace: ÚS opakovaně (Pl.ÚS 4/19 a další) potvrdil profesní povahu opatření; nejde o trest, ale o ochranu důvěry v advokacii.
+- **„Pozastavení v kárném řízení porušuje presumpci neviny."** Neutralizace: jde o opatření profesní povahy, nikoli o trest, ale o ochranu důvěry v advokacii.
 - **Slabé místo:** odst. 1 písm. a) vyžaduje pečlivé posouzení, zda konkrétní funkce (např. neuvolněný zastupitel, člen dozorčí rady) skutečně zakládá pracovní/služební poměr nebo neslučitelnou činnost — hraniční případy jsou sporné a chybí jednotná správní praxe.
 
 #### H. Praktický závěr
@@ -2004,7 +1995,6 @@ Pozastavení **není** absolutní zánik všech advokátních povinností — za
 - *Komentované ustanovení:* § 9a odst. 1 (zákaz poskytovat právní služby, zánik členství a pasivního volebního práva v orgánech Komory) a odst. 2 (trvání pojištění, příspěvku, kárné odpovědnosti, účasti ve společnosti).
 - *Související ustanovení téhož zákona:* § 8b odst. 1 písm. h) (pozastavení na žádost), § 9b (zánik), § 24a (pojištění), § 30 odst. 1 (příspěvky/platby), § 41 odst. 1 (orgány Komory), § 56 (další činnosti).
 - *Související předpisy:* stavovský předpis o příspěvcích (snížený příspěvek a úlevy pro rodičovskou dovolenou); § 2 odst. 1 ZA (zákaz pokoutnictví).
-- *Judikatura:* kárná praxe ÚS k odpovědnosti advokátů (Pl.ÚS 4/19 a další) — kárná odpovědnost trvá i za jednání v době pozastavení.
 
 **4. Subsumpce.** (i) Sepsání kupní smlouvy je poskytnutím právní služby; i bezúplatné a jednorázové poskytnutí může naplnit zákaz dle odst. 1 písm. a), zejména má-li povahu soustavnější činnosti — jde o porušení pozastavení. (ii) Povinnost platit příspěvek dle § 30 odst. 1 pozastavením **nezaniká** (odst. 2 písm. c); E je povinna platit dál, byť ve snížené sazbě. (iii) Pasivní volební právo do orgánů dle § 41 odst. 1 písm. b), d)–f) pozastavením zaniká (odst. 1 písm. d) — E nemůže být do představenstva volena. Nárok na náhradu škody z minulosti je kryt pojištěním, jež dle odst. 2 písm. b) trvá.
 
@@ -2727,7 +2717,7 @@ Vážné napětí mezi **nezávislostí advokáta** (§ 3 odst. 1) a **podříze
   - **v rozporu se stavovským předpisem** (typicky pokyn k urážlivému projevu vůči soudu);
   - **v rozporu s pokyny klienta** (klient má primární právo určovat strategii svého případu).
 
-Tento třístupňový filtr brání tomu, aby zaměstnaný advokát byl pouhým „nástrojem" zaměstnavatele bez vlastní úvahy. **Pl.ÚS 22/19, 26/19** v kárné praxi opakovaně potvrdily, že zaměstnaný advokát má **samostatnou kárnou odpovědnost** — nemůže se zprostit poukazem na pokyn zaměstnavatele.
+Tento třístupňový filtr brání tomu, aby zaměstnaný advokát byl pouhým „nástrojem" zaměstnavatele bez vlastní úvahy. Zaměstnaný advokát má **samostatnou kárnou odpovědnost** — nemůže se zprostit poukazem na pokyn zaměstnavatele.
 
 > **Praktický příklad:** zaměstnaný advokát v transakční praxi dostane od staršího partnera pokyn k vypracování stanoviska, jež je v rozporu s ustálenou judikaturou ÚS. Zaměstnaný advokát musí: (i) na riziko upozornit; (ii) pokud partner trvá na pokynu, zaměstnaný advokát stanovisko vypracovat může, ale musí zaznamenat svou výhradu; (iii) pokud by stanovisko porušilo právní/stavovský předpis (typicky šlo by o falešné stanovisko vědomě podsouvané klientovi), musí pokyn **odmítnout**.
 
@@ -2741,7 +2731,7 @@ Tento třístupňový filtr brání tomu, aby zaměstnaný advokát byl pouhým 
 - *Komentované ustanovení:* § 15a odst. 3 (exkluzivita — jeden zaměstnavatel, zákaz souběžného samostatného výkonu), odst. 5 (zákaz dalšího zaměstnávání), odst. 6 (vázanost pokyny jen v mezích právních/stavovských předpisů a pokynů klienta).
 - *Související ustanovení téhož zákona:* § 3 odst. 1 (nezávislost), § 16 (čestně a svědomitě, poučovací povinnost), § 15b (vystupování), § 15c (odpovědnost dle ZP), § 21 (mlčenlivost).
 - *Související předpisy:* zák. č. 262/2006 Sb. (zákoník práce); Etický kodex ČAK (usn. č. 1/1997 Věstníku).
-- *Judikatura:* Pl.ÚS 22/19, 26/19 — zaměstnaný advokát má samostatnou kárnou odpovědnost a nezprostí se poukazem na pokyn zaměstnavatele; NS 25 Cdo 347/2016 (poučovací povinnost ohledně právních důsledků).
+- *Judikatura:* NS 25 Cdo 347/2016 (poučovací povinnost ohledně právních důsledků).
 
 **4. Subsumpce.** Pokyn partnera R **nezavazuje** v rozsahu, v němž je v rozporu s právním/stavovským předpisem nebo s pokyny klienta (odst. 6). Vědomě zavádějící stanovisko porušuje § 16 (čestně a svědomitě) a důvěru klienta — R je povinen na riziko upozornit a vadný pokyn odmítnout. Přijetí vlastního klienta „na volné noze" porušuje exkluzivitu (odst. 3 — zákaz souběžného samostatného výkonu). Zaměstnání paralegala porušuje odst. 5 (zákaz dalšího zaměstnávání v souvislosti s advokacií).
 
@@ -2752,7 +2742,7 @@ Tento třístupňový filtr brání tomu, aby zaměstnaný advokát byl pouhým 
 #### G. Protiargumenty a rizika
 
 - **„Zaměstnaný advokát je vázán pokyny zaměstnavatele jako každý zaměstnanec."** Nesprávné: odst. 6 stanoví trojí filtr (právní předpis, stavovský předpis, pokyny klienta); v jejich rozporu pokyn nezavazuje.
-- **„Za pochybení odpovídá kancelář, ne associate."** Jen navenek vůči klientovi (§ 24); kárně odpovídá associate samostatně (Pl.ÚS 22/19, 26/19) a vnitřně dle ZP (§ 15c).
+- **„Za pochybení odpovídá kancelář, ne associate."** Jen navenek vůči klientovi (§ 24); kárně odpovídá associate samostatně a vnitřně dle ZP (§ 15c).
 - **Slabé místo:** hranice mezi „přípustně agresivní strategií" a „porušením stavovského předpisu" je hodnotová; R by měl výhradu vždy zaznamenat písemně.
 
 #### H. Praktický závěr
