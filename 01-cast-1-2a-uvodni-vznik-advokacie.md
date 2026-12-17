@@ -605,7 +605,7 @@ Přehled deseti podmínek (písm. a) – j)):
 
 #### Plná svéprávnost (písm. a)
 
-Žadatel musí být **plně svéprávný** ve smyslu § 15 a § 30 obč. zák. Před účinností novely 192/2021 Sb. byla problémovou kategorií osoba s **omezenou svéprávností**, jež nemohla být advokátem. Po reformě institutu podpůrných opatření (nápomoc při rozhodování, zastoupení členem domácnosti, opatrovnictví s podpůrnými opatřeními) vznikla otázka, zda i tato podpora vylučuje výkon advokacie.
+Žadatel musí být **plně svéprávný** ve smyslu § 15 a § 30 obč. zák. Osoba s **omezenou svéprávností** advokátem být nemůže. Po zavedení podpůrných opatření občanským zákoníkem účinným od 1. 1. 2014 (nápomoc při rozhodování, zastoupení členem domácnosti, § 38 a násl. obč. zák.) vznikla otázka, zda i tato podpora vylučuje výkon advokacie.
 
 **Podpůrná opatření** svéprávnost neomezují, a výkon advokacie proto automaticky nevylučují — § 7b odst. 1 písm. c) váže vyškrtnutí jen na omezení svéprávnosti rozhodnutím soudu. Praktický dopad: drobné podpůrné opatření (např. nápomoc při rozhodování dle § 45 obč. zák.) nevede k automatickému zániku oprávnění; pouze plné omezení svéprávnosti (nyní výjimečné) má důsledek vyškrtnutí.
 
@@ -1506,7 +1506,7 @@ Komora zaznamená vyškrtnutí **bez odkladu, nejpozději do 1 měsíce** od chv
 **3. Použitelné právo.**
 - *Komentované ustanovení:* § 7b ZA — sedm důvodů vyškrtnutí ex lege (odst. 1) a záznam s vyrozuměním (odst. 2).
 - *Související ustanovení téhož zákona:* § 5 odst. 1 písm. f) (pětiletá karence pro znovuzápis po konkursu), § 15 (advokátní společnost), § 27 (zástup), § 56a (úschovy), § 5 odst. 1 písm. a) (svéprávnost).
-- *Související předpisy:* insolvenční zákon (prohlášení konkursu); § 57 obč. zák. (omezení svéprávnosti); § 38 a násl. obč. zák. (podpůrná opatření, novela 192/2021 Sb.).
+- *Související předpisy:* insolvenční zákon (prohlášení konkursu); § 57 obč. zák. (omezení svéprávnosti); § 38 a násl. obč. zák. (podpůrná opatření, od 1. 1. 2014).
 
 **4. Subsumpce.** Konkurs vůči advokátní společnosti naplňuje **objektivně** znak § 7b odst. 1 písm. f) — vyškrtnut je **každý společník** bez ohledu na osobní zavinění; jde o vázané ex lege vyškrtnutí. Drobné **podpůrné opatření** u Z. **nenaplňuje** písm. c) — vyškrtnutí vyžaduje omezení svéprávnosti (§ 57 obč. zák.), nikoli pouhou nápomoc.
 
