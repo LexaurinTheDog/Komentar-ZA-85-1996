@@ -66,7 +66,7 @@ Aktuální znění k **1. 1. 2026** (zdroj: lokální výtah z e-Sbírky; konsol
 
 - **Advokátní tarif** — vyhláška č. 177/1996 Sb. (odměna advokáta, §§ 7–9 mimosmluvní odměna; novely 2025/2026 mění § 9 odst. 5–7) → [Komentář k AT](/home/vojtech/Komentar-AT-177-1996/)
 - **Advokátní kárný řád** — vyhláška č. 244/1996 Sb. (procesní pravidla kárných senátů ČAK)
-- **AML** — zákon č. 253/2008 Sb. — povinná identifikace klienta i u advokáta (s výhradou advokátní mlčenlivosti); SDEU *Orde van Vlaamse Balies* C-694/20 — advokát NEMUSÍ oznámit transakce v rámci poskytování právní rady
+- **AML** — zákon č. 253/2008 Sb. — povinná identifikace klienta i u advokáta (s výhradou advokátní mlčenlivosti); SDEU *Ordre des barreaux francophones et germanophone* C-305/05 — informační povinnost a povinnost spolupráce podle AML nedopadají na advokáta při zjišťování právního postavení klienta a při jeho obhajobě či zastupování v soudním řízení
 - **Mediace** — zákon č. 202/2012 Sb.
 - **Notářský řád** — zákon č. 358/1992 Sb. (paralela; samostatný komentář v plánu)
 - **Exekuční řád** — zákon č. 120/2001 Sb. → [Komentář k EŘ](/home/vojtech/Komentar-ER-120-2001/)

@@ -221,7 +221,7 @@ Mlčenlivost ze zákona zavazuje **i zaměstnance, koncipienty a další osoby**
 
 #### G. Protiargumenty a rizika
 
-- *„AML povinnosti prolamují mlčenlivost vždy."* Neutralizace: dle C‑694/20 zůstává běžná právní agenda chráněna; prolomení dopadá jen na advokáta v neadvokátní roli (specifická agenda dle § 2 AML).
+- *„AML povinnosti prolamují mlčenlivost vždy."* Neutralizace: dle C‑305/05 Ordre des barreaux francophones et germanophone zůstává chráněna činnost advokáta při zjišťování právního postavení klienta a při jeho obhajobě či zastupování v soudním řízení; prolomení dopadá jen na advokáta v neadvokátní roli (specifická agenda dle § 2 AML).
 - *„Smrt klienta ukončuje mlčenlivost."* Odst. 8 a odst. 2: povinnost trvá vůči právním nástupcům i po vyškrtnutí advokáta ze seznamu.
 - Slabé místo: posouzení autenticity zproštění (tíseň/nátlak dle odst. 2 in fine) je na advokátovi a může být zpochybněno — vhodné je zproštění ověřit a archivovat.
 
@@ -2220,13 +2220,13 @@ Pro vyškrtnutí v AML-režimu se použijí přiměřeně **§§ 35a až 35e ZA*
 - *Komentované ustanovení:* § 35ea odst. 1 (subsidiárně zákon o přestupcích a Hlava IV s výjimkami), odst. 2–3 (vyloučení mlčenlivosti), odst. 4 (pokračování po zániku statutu), odst. 5 (zvláštní správní tresty), odst. 6 (přiměřeně § 35a–35e).
 - *Související ustanovení téhož zákona:* § 32 odst. 2 (vyloučení AML z kárného provinění), § 21 odst. 6 a odst. 10 (mlčenlivost a AML), § 33 odst. 2 (vyloučeno — lhůty), § 35b (vyloučeno — zahlazení).
 - *Související předpisy:* zákon č. 253/2008 Sb. (AML), zákon č. 250/2016 Sb. (odpovědnost za přestupky), směrnice/judikatura k LPP.
-- *Judikatura:* SDEU C‑694/20 Orde van Vlaamse Balies (meze AML-povinností u advokátní agendy).
+- *Judikatura:* SDEU C‑305/05 Ordre des barreaux francophones et germanophone (meze AML-povinností u advokátní agendy).
 
 **4. Subsumpce.** Jde o AML-porušení → nikoli kárné provinění (§ 32 vyloučen), ale přestupek dle § 35ea. Mlčenlivosti se nelze dovolat (odst. 2). Řízení pokračuje i po vyškrtnutí na žádost (odst. 4). Místo zákazu činnosti lze uložit vyškrtnutí ze seznamu (odst. 5).
 
-**5. Řešení.** Komora vede přestupkové řízení bez ohledu na žádost o vyškrtnutí; promlčení a zahlazení se řídí přestupkovým zákonem (vyloučení § 33 odst. 2 a § 35b). Lze uložit zvláštní správní trest (vyškrtnutí). Procesní krok: posoudit, zda šlo o advokátní, či specifickou AML-agendu (LPP dle C‑694/20).
+**5. Řešení.** Komora vede přestupkové řízení bez ohledu na žádost o vyškrtnutí; promlčení a zahlazení se řídí přestupkovým zákonem (vyloučení § 33 odst. 2 a § 35b). Lze uložit zvláštní správní trest (vyškrtnutí). Procesní krok: posoudit, zda šlo o advokátní, či specifickou AML-agendu (LPP dle C‑305/05).
 
-**6. Varianty.** (a) Týká-li se věc běžné právní agendy chráněné advokátním privilegiem, AML-oznamovací povinnost dle C‑694/20 nedopadá. (b) U koncipienta lze uložit vyškrtnutí ze seznamu koncipientů (odst. 5 písm. b)).
+**6. Varianty.** (a) Týká-li se věc běžné právní agendy chráněné advokátním privilegiem, AML-oznamovací povinnost nedopadá (C‑305/05). (b) U koncipienta lze uložit vyškrtnutí ze seznamu koncipientů (odst. 5 písm. b)).
 
 #### G. Protiargumenty a rizika
 
@@ -2241,7 +2241,7 @@ AML-porušení advokáta se neřeší kárně, ale jako přestupek projednávan�
 
 **Checklist (advokát / soud / správní orgán / adresát normy):**
 - [ ] Jde o AML-porušení (přestupek dle § 35ea), nikoli kárné provinění?
-- [ ] Týká se věc advokátní agendy chráněné privilegiem, nebo specifické AML-agendy (C‑694/20)?
+- [ ] Týká se věc advokátní agendy chráněné privilegiem, nebo specifické AML-agendy (C‑305/05)?
 - [ ] Nelze uplatnit mlčenlivost (odst. 2–3)?
 - [ ] Pokračuje řízení i po zániku statutu pachatele (odst. 4)?
 - [ ] Je zvolen přípustný správní trest (odst. 5) a aplikováno přestupkové promlčení/zahlazení?
@@ -2286,6 +2286,6 @@ Z této srovnávací tabulky plyne, že **advokátská mlčenlivost je z hledisk
 
 #### Závěrečná poznámka k judikatuře Ústavního soudu
 
-Ústavní soud v posledních letech několikrát zasahoval do úpravy advokátní mlčenlivosti a do souvisejících institutů — zejména pokud jde o **prohlídky advokátních kanceláří** (zachování role Komory dle § 85b TŘ), o **rozsah povinností vyplývajících z AML** (s ohledem na unijní judikaturu — věc **C‑694/20 Orde van Vlaamse Balies**) a o procesní záruky kárného řízení. Aplikační praxe musí tyto závěry brát v úvahu při výkladu ZA jako celku — jakákoli tendence k extenzivnímu výkladu výjimek z mlčenlivosti nebo k omezení procesních záruk kárně obviněného musí být konfrontována s ústavněprávním standardem ochrany práva na právní pomoc, práva na obhajobu a práva na spravedlivý proces.
+Ústavní soud v posledních letech několikrát zasahoval do úpravy advokátní mlčenlivosti a do souvisejících institutů — zejména pokud jde o **prohlídky advokátních kanceláří** (zachování role Komory dle § 85b TŘ), o **rozsah povinností vyplývajících z AML** (s ohledem na unijní judikaturu — věci **C‑305/05 Ordre des barreaux francophones et germanophone** a, k oznamovacím povinnostem podle DAC 6, **C‑694/20 Orde van Vlaamse Balies**) a o procesní záruky kárného řízení. Aplikační praxe musí tyto závěry brát v úvahu při výkladu ZA jako celku — jakákoli tendence k extenzivnímu výkladu výjimek z mlčenlivosti nebo k omezení procesních záruk kárně obviněného musí být konfrontována s ústavněprávním standardem ochrany práva na právní pomoc, práva na obhajobu a práva na spravedlivý proces.
 
 Kapitola §§ 20–35ea ZA tak představuje **normativní jádro advokátní profese** — místo, kde se setkávají soukromoprávní instituty (smlouva, odpovědnost za škodu, pojištění) s veřejnoprávními garancemi (mlčenlivost, kárná samospráva) a kde je zákonodárcem nastolena jemná rovnováha mezi profesní svobodou advokáta a zájmem klienta i veřejnosti na řádném výkonu této profese.
